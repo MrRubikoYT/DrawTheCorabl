@@ -1,0 +1,10 @@
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\bin\Debug\DrawTheCorabl.exe.config
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\bin\Debug\DrawTheCorabl.exe
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\bin\Debug\DrawTheCorabl.pdb
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\obj\Debug\DrawTheCorabl.csproj.AssemblyReference.cache
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\obj\Debug\DrawTheCorabl.Form1.resources
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\obj\Debug\DrawTheCorabl.Properties.Resources.resources
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\obj\Debug\DrawTheCorabl.csproj.GenerateResource.cache
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\obj\Debug\DrawTheCorabl.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\obj\Debug\DrawTheCorabl.exe
+C:\Users\Kondr\source\repos\DrawTheCorabl\DrawTheCorabl\obj\Debug\DrawTheCorabl.pdb
